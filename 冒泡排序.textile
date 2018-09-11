@@ -1,0 +1,26 @@
+#！/usr/bin/env python
+# -*- coding:utf-8 -*-
+
+def mp_sort(numbs):
+    for i in range(len(numbs) - 1):
+        for j in range(len(numbs) - i - 1):
+            if numbs[j] > numbs[j+1]:
+                numbs[j],numbs[j+1] = numbs[j+1],numbs[j]
+    return numbs
+
+
+print mp_sort([34,56,58,2,12,34,59])
+		    
+   
+
+#常见的冒泡排序法，如[7,2,5,1,4]  
+当 i = 0 ，进入第二个for , 循环次数5-0-1=4次，当j = 0  [2,7,5,1,4]
+                                           j = 1   [2,5,7,1,4]
+																																					j = 2   [2,5,1,7,4]
+																																							 j = 3   [2,5,1,4,7]
+当 i = 1 ，进入第二个for , 循环次数5-1-1=3次,  当j = 0   [2,5,1,4,7]
+                                                                               j = 1   [2,1,5,4,7]
+																																					     j = 2   [2,1,4,5,7]
+当 i = 2 ，进入第二个for , 循环次数5-2-1=2次,  当j = 0   [1,2,4,5,7]
+                                                                               j = 1   [1,2,4,5,7]
+当 i = 3 ，进入第二个for , 循环次数5-3-1=1次,  当j = 0   [1,2,4,5,7]
